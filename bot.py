@@ -7,7 +7,7 @@ from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTyp
 from google import genai
 
 # ===== استخدام Environment Variables =====
-TELEGRAM_TOKEN = os.environ.get("8591190238:AAH3w5wjyuffL7pdP1xDTcwJ-hLlAkqxUqw8591190238:AAH3w5wjyuffL7pdP1xDTcwJ-hLlAkqxUqw")
+TELEGRAM_TOKEN = os.environ.get("8591190238:AAH3w5wjyuffL7pdP1xDTcwJ-hLlAkqxUqw")
 GEMINI_API_KEY = os.environ.get("AIzaSyByAcaky6hbgMGcSup2vfXRyaAyxVD4beU")
 client = genai.Client(api_key=GEMINI_API_KEY)
 model_name = "gemini-1.5-flash"
